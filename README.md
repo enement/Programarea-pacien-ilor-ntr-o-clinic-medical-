@@ -36,7 +36,7 @@ Scopul aplicației este simplificarea procesului de programare, organizarea info
 
 Prototipul interactiv a fost realizat în Figma.
 
-[Deschide prototipul interactiv în Figma](LINK_FIGMA)
+[Deschide prototipul interactiv în Figma](https://www.figma.com/design/mLdqp65FjjXsbGIAqAmxQ5/Programarea-pacien%C8%9Bilor-%C3%AEntr-o-clinic%C4%83-medical%C4%83?node-id=0-1&t=QeNyOEkD7kORXAF5-1)
 
 ## 6. Documentație
 
